@@ -19007,6 +19007,12 @@
                     <persName type="variant" xml:lang="he">אלחנן דוד קרמי</persName>
                     <!-- Found in: ../../hebrew-mss/collections/MS_Reggio_55.xml -->
                 </person>
+                <person xml:id="person_7121">
+                    <persName type="display">Meir ha-Kohen</persName>
+                    <persName type="variant">Meʾir ha-Kohen</persName>
+                    <persName type="variant" xml:lang="he">מאיר הכהן</persName>
+                    <!-- Found in: ../../hebrew-mss/collections/MS_Arch_Selden_A_4.xml -->
+                </person>
             </listPerson>
         </body>
     </text>

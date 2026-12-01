@@ -6,7 +6,11 @@
         <fileDesc>
             <titleStmt>
                 <title>Digital description of MS. Pococke 229</title>
-                <respStmt xml:id="BW"><resp when="2024">Cataloguer</resp><persName>Benjamin Whittle</persName></respStmt><respStmt xml:id="ZB">
+                <respStmt xml:id="BW">
+                    <resp when="2024">Cataloguer</resp>
+                    <persName>Benjamin Whittle</persName>
+                </respStmt>
+                <respStmt xml:id="ZB">
                     <resp when="2016">Cataloguer</resp>
                     <name type="person">Zsofia Buda</name>
                 </respStmt>
@@ -22,7 +26,8 @@
                         <settlement>Oxford</settlement>
                         <postCode>OX1 3BG</postCode>
                         <addrLine>
-                            <ref target="http://www.bodleian.ox.ac.uk/libraries/collections">Bodleian Library</ref>
+                            <ref target="http://www.bodleian.ox.ac.uk/libraries/collections"
+                                >Bodleian Library</ref>
                         </addrLine>
                         <addrLine>
                             <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
@@ -57,13 +62,16 @@
                         <msItem n="1" xml:id="MS_Poc_229_a">
                             <locus>ff. 1v-205v</locus>
                             <author>
-                                <persName ref="http://viaf.org/viaf/59877351" key="person_67929844">Tanḥum ben Joseph, of Jerusalem, -1291 </persName>
+                                <persName ref="http://viaf.org/viaf/59877351" key="person_67929844"
+                                    >Tanḥum ben Joseph, of Jerusalem, -1291 </persName>
                                 <persName xml:lang="he"> תנחום בן יוסף, הירושלמי</persName>
                             </author>
                             <title>Al-Murshid al-kafi </title>
                             <title xml:lang="he">אלמרשד אלכאפי</title>
                             <note>Lexicon to Maimonides' Mishneh Torah</note>
-                            <colophon>Colophon on fol. XXX: <foreign xml:lang="he">"וכתבה לנפסה ... מוסי אבן עבד אלמחסאן ס"ט ... תלת ועשרין פי שבט שנת אתש"פ לשטרות במדינת צובה דעל נהר קוקיון מותבה"</foreign>.</colophon>
+                            <colophon>Colophon on fol. XXX: <foreign xml:lang="he">"וכתבה לנפסה ...
+                                    מוסי אבן עבד אלמחסאן ס"ט ... תלת ועשרין פי שבט שנת אתש"פ לשטרות
+                                    במדינת צובה דעל נהר קוקיון מותבה"</foreign>.</colophon>
                             <textLang mainLang="he">Hebrew</textLang>
                         </msItem>
                     </msContents>
@@ -89,7 +97,8 @@
                         <provenance/>
                         <acquisition>Edward Pococke's collection of oriental MSS (mostly Armenian,
                             Hebrew and Arabic) was purchased by the Library for £800 in 1692 (see
-                            <hi rend="italic">Summary Catalogue</hi>, vol. II, p. 1008).</acquisition>
+                                <hi rend="italic">Summary Catalogue</hi>, vol. II, p.
+                            1008).</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
@@ -97,25 +106,33 @@
                                 <source> Manuscript description based on <bibl>Catalogue of the
                                         Hebrew Manuscripts in the Bodleian Library, vol. I, by Adolf
                                         Neubauer, Oxford 1886, </bibl>
-                                    <ref facs="bej0304.jpg" target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015034251762&amp;seq=316">No.
-                                        1525</ref>, <bibl>Catalogue of the Hebrew manuscripts in the
-                                        Bodleian Library; Supplement of Addenda and Corrigenda to
-                                        Vol. I <ref facs="beo0183.jpg" target="https://babel.hathitrust.org/cgi/pt?id=uva.x002588168&amp;seq=183">No. 1525. </ref>
-                                    </bibl> and on
-                                    the data of the <ref target="http://aleph.nli.org.il:80/F/?func=direct&amp;doc_number=000093981&amp;local_base=NNLMSS">Institute of Microfilmed Hebrew Manuscripts</ref>, National
+                                    <ref facs="bej0304.jpg"
+                                        target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015034251762&amp;seq=316"
+                                        >No. 1525</ref>, <bibl>Catalogue of the Hebrew manuscripts
+                                        in the Bodleian Library; Supplement of Addenda and
+                                        Corrigenda to Vol. I <ref facs="beo0183.jpg"
+                                            target="https://babel.hathitrust.org/cgi/pt?id=uva.x002588168&amp;seq=183"
+                                            >No. 1525. </ref>
+                                    </bibl> and on the data of the <ref
+                                        target="http://aleph.nli.org.il:80/F/?func=direct&amp;doc_number=000093981&amp;local_base=NNLMSS"
+                                        >Institute of Microfilmed Hebrew Manuscripts</ref>, National
                                     Library of Israel with additional enhancements by the
                                     cataloguer. </source>
                             </recordHist>
                             <availability status="restricted">
                                 <p>Entry to read in the Library is permitted only on presentation of
-                                    a valid reader's card (for admissions procedures contact <ref target="http://www.bodleian.ox.ac.uk/services/admissions/">Bodleian Admissions</ref>). Contact
-                                        <email>specialcollections.enquiries@bodleian.ox.ac.uk</email> for further
-                                    information on the availability of this manuscript.</p>
+                                    a valid reader's card (for admissions procedures contact <ref
+                                        target="http://www.bodleian.ox.ac.uk/services/admissions/"
+                                        >Bodleian Admissions</ref>). Contact
+                                        <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
+                                    for further information on the availability of this
+                                    manuscript.</p>
                             </availability>
                         </adminInfo>
                         <surrogates>
                             <bibl type="digital-facsimile" subtype="full">
-                                <ref target="https://digital.bodleian.ox.ac.uk/objects/886c7f75-566d-4508-a9df-4ba920e5e34c/">
+                                <ref
+                                    target="https://digital.bodleian.ox.ac.uk/objects/886c7f75-566d-4508-a9df-4ba920e5e34c/">
                                     <title>Digital Bodleian</title>
                                 </ref>
                                 <note>(full digital facsimile)</note>
@@ -125,12 +142,16 @@
                             </bibl>
                         </surrogates>
                         <listBibl>
-                            <bibl>Neubauer, Adolf, <hi rend="italic">Catalogue  of the Hebrew Manuscripts in the
-                                Bodleian Library </hi>(Oxford, 1886), <ref target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015034251762&amp;seq=316">no. 1525.</ref></bibl>
-                            <bibl>Beit-Arié, Malachi and R.A. May (eds), <hi rend="italic">Catalogue of the Hebrew
-                                manuscripts in the Bodleian Library; Supplement of Addenda and
-                                Corrigenda to Vol. I </hi>(A. Neubauer’s Catalogue) (Oxford: Clarendon
-                                Press, 1994), <ref target="https://babel.hathitrust.org/cgi/pt?id=uva.x002588168&amp;seq=183">no. 1525.</ref></bibl>
+                            <bibl>Neubauer, Adolf, <hi rend="italic">Catalogue of the Hebrew
+                                    Manuscripts in the Bodleian Library </hi>(Oxford, 1886), <ref
+                                    target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015034251762&amp;seq=316"
+                                    >no. 1525.</ref></bibl>
+                            <bibl>Beit-Arié, Malachi and R.A. May (eds), <hi rend="italic">Catalogue
+                                    of the Hebrew manuscripts in the Bodleian Library; Supplement of
+                                    Addenda and Corrigenda to Vol. I </hi>(A. Neubauer’s Catalogue)
+                                (Oxford: Clarendon Press, 1994), <ref
+                                    target="https://babel.hathitrust.org/cgi/pt?id=uva.x002588168&amp;seq=183"
+                                    >no. 1525.</ref></bibl>
                         </listBibl>
                     </additional>
                 </msDesc>
@@ -150,9 +171,9 @@
                 </taxonomy>
                 <taxonomy xml:id="IMHM">
                     <desc>Catalogue of the <bibl>
-                            <ref target="http://www.jnul.huji.ac.il/imhm/">
-                                Institute of Microfilmed Hebrew Manuscripts, Jewish National and
-                                University Library, Jerusalem</ref>
+                            <ref target="http://www.jnul.huji.ac.il/imhm/"> Institute of Microfilmed
+                                Hebrew Manuscripts, Jewish National and University Library,
+                                Jerusalem</ref>
                         </bibl>
                     </desc>
                 </taxonomy>
@@ -177,7 +198,9 @@
             </textClass>
         </profileDesc>
         <revisionDesc>
-            <change when="2024" who="BW"><persName>Benjamin Whittle</persName> updated this file for publication</change><change when="2016-01-20">
+            <change when="2024" who="BW"><persName>Benjamin Whittle</persName> updated this file for
+                publication</change>
+            <change when="2016-01-20">
                 <name type="person">Zsofia Buda</name> created this file</change>
         </revisionDesc>
     </teiHeader>
