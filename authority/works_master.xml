@@ -16,6 +16,13 @@
    <text>
       <body>
          <listBibl>
+            <bibl xml:id="work_3392">
+               <title type="uniform">Mishneh Torah (Sefer Neziḳin - Sefer Shofṭim)</title>
+               <title type="variant" xml:lang="he">משנה תורה (ספר נזיקין–שופטים)</title>
+               <title type="variant">Mishneh Torah (Books XI-XIII)</title>
+               <ref target="MS_Arch_Selden_A_4-item1"/>
+               <!-- ../../hebrew-mss/collections/MS_Arch_Selden_A_4.xml#MS_Arch_Selden_A_4-item1 -->
+               <textLang mainLang="he"/>
             <bibl xml:id="work_3391">
                <title type="uniform">Sefer ha-ʾOt</title>
                <title type="variant" xml:lang="he">ספר האות</title>
