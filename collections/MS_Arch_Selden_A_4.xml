@@ -6,13 +6,17 @@
         <fileDesc>
             <titleStmt>
                 <title>Digital description of MS. Arch. Selden. A. 4</title>
-                <respStmt xml:id="BW">
-                    <resp when="2024">Cataloguer</resp>
-                    <persName>Benjamin Whittle</persName>
-                </respStmt>
                 <respStmt xml:id="ZB">
                     <resp when="2016">Cataloguer</resp>
                     <name type="person">Zsofia Buda</name>
+                </respStmt>
+                <respStmt xml:id="BW">
+                    <resp when="2024">Cataloguer</resp>
+                    <name type="person">Benjamin Whittle</name>
+                </respStmt>
+                <respStmt xml:id="CP">
+                    <resp when="2026">Cataloguer</resp>
+                    <persName>Celeste Pan</persName>
                 </respStmt>
             </titleStmt>
             <publicationStmt>
@@ -38,8 +42,7 @@
                 <idno type="catalogue">Hebrew</idno>
             </publicationStmt>
             <sourceDesc>
-                <msDesc xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_Arch_Selden_A_4"
-                    xml:lang="en">
+                <msDesc xml:lang="en">
                     <msIdentifier>
                         <country>United Kingdom</country>
                         <region type="county">Oxfordshire</region>
@@ -65,47 +68,82 @@
                         <summary>Mishneh Torah (Sefer Neziḳin - Sefer Shofṭim) by
                             Maimonides</summary>
                         <msItem n="1" xml:id="MS_Arch_Selden_A_4_a">
-                            <locus>ff. 1r-300v</locus>
-                            <title xml:lang="he"> משנה תורה (ספר נזיקין-שופטים)</title>
-                            <title xml:lang="he-Latn-x-lc">Mishneh Torah (Sefer Neziḳin - Sefer
-                                Shofṭim)</title>
+                            <locus>ff. 1r-303v</locus>
+                            <title xml:lang="he" key="work_3392"> משנה תורה (ספר
+                                נזיקין-שופטים)</title>
+                            <title xml:lang="he-Latn-x-lc" key="work_3392">Mishneh Torah (Sefer
+                                Neziḳin - Sefer Shofṭim)</title>
                             <author ref="http://viaf.org/viaf/100185495" key="person_100185495">
                                 <persName>Maimonides, Moses, 1135-1204 </persName>
                                 <persName xml:lang="he">משה בן מימון</persName>
                             </author>
-                            <note>At the end of the different books are Responsa on the subjects
-                                treated in the book, chiefly of <persName key="person_89860273">Meir
-                                    of Rothenburg</persName>.</note>
-                            <colophon> </colophon>
+                            <note>Contains three books (Books XI-XIII) of the <hi rend="italic"
+                                    >Mishneh Torah</hi>: Sefer Neziḳin (<locus>ff. 1v-53r</locus>),
+                                Sefer Ḳinyan (<locus>ff. 60v-128v</locus>), and Sefer Shofṭim
+                                    (<locus>ff. 145r-293v</locus>).</note>
+                            <note>Each of the books is followed by responsa on the subjects treated
+                                in the book, chiefly of <persName key="person_89860273">Meir of
+                                    Rothenburg</persName>; these are found on <locus>ff.
+                                    53v-60v</locus>, <locus>ff. 129r-144v</locus>, and <locus>ff.
+                                    294r-303v</locus> respectively.</note>
+                            <note>Contains the <hi rend="italic">Haggahot Maimuniyyot <foreign
+                                        xml:lang="he">הגהות מיימוניות</foreign></hi>, which has been
+                                copied in small text blocks which are incorporated within the two
+                                main text columns.</note>
                             <textLang mainLang="he">Hebrew</textLang>
                         </msItem>
                     </msContents>
                     <physDesc>
                         <objectDesc form="codex">
                             <supportDesc material="perg">
-                                <support>parchment<watermark/>
-                                </support>
-                                <extent>ff. 300</extent>
-                                <foliation>Foliation in Arabic numerals. </foliation>
+                                <support>parchment </support>
+                                <extent>ff. 304 <dimensions type="leaf" unit="mm">
+                                        <height>357</height>
+                                        <width>272</width>
+                                    </dimensions></extent>
                             </supportDesc>
                             <layoutDesc>
-                                <layout columns="1"/>
+                                <layout columns="2">
+                                    <p>In double columns.</p>
+                                </layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <summary>Ashkenazi semi-cursive script.</summary>
-                            <handNote scope="major" script="ashkenazi" rend="semi-cursive"/>
+                            <summary>Ashkenazi semi-cursive script</summary>
+                            <handNote/>
                         </handDesc>
+                        <decoDesc>
+                            <p>On <locus>f. 1r</locus>, an illuminated initial word panel for Sefer
+                                Neziḳin; both the thin borders of the panel and the letters are
+                                gilded. The background is painted pink and green, with delicate
+                                penwork vinescrolls drawn in black and white ink. The style of the
+                                decoration can be dated to the mid- or late-fourteenth century,
+                                making it roughly contemporary to the copying of the text; however,
+                                the fact that the text does not follow the panel directly, but
+                                begins on the verso, might indicate that the decoration was added
+                                somewhat later.</p>
+                        </decoDesc>
+                        <bindingDesc>
+                            <p>Smooth dark brown leather on thick wooden boards. On the spine, the
+                                current shelfmark alongside the Summary Catalogue Number (3163) and
+                                the Uri number (CC) have been painted in white.</p>
+                            <condition>The original decorated metal frames and central bosses on the
+                                right and left boards are now missing. The two clasps are also
+                                mostly absent, except for the square metal plates holding the straps
+                                (now trimmed away) in place on the left board. </condition>
+                        </bindingDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origPlace>[Ashkenaz]</origPlace>
-                            <origDate when="1350" calendar="Gregorian">[mid-14th century]</origDate>
+                            <origPlace>[Ashkenaz</origPlace>
+                            <origDate calendar="#Gregorian" notBefore="1325" notAfter="1375"
+                                >mid-14th century]</origDate>
                         </origin>
                         <provenance/>
-                        <acquisition>The MS belonged to the collection of John Selden (1584-1654),
-                            lawyer and historical and linguistic scholar and it was acquired by the
-                            Library in 1659.</acquisition>
+                        <acquisition>The MS belonged to the collection of the jurist, historian and
+                            Hebraist <persName key="person_51728429">John Selden</persName>
+                            <date calendar="#Gregorian">(1584-1654)</date>; it was acquired by the
+                            Library in <date calendar="#Gregorian">1659</date>.</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
@@ -113,12 +151,12 @@
                                 <source> Manuscript description based on <bibl>Catalogue of the
                                         Hebrew Manuscripts in the Bodleian Library, vol. I, by Adolf
                                         Neubauer, Oxford 1886, </bibl>
-                                    <ref facs="bej0213.jpg bej0095.jpg"
+                                    <ref
                                         target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015034251762&amp;seq=105"
                                         >No. 610 </ref>, <bibl>Catalogue of the Hebrew manuscripts
                                         in the Bodleian Library; Supplement of Addenda and
                                         Corrigenda to Vol. I, </bibl>
-                                    <ref facs="beo0102.jpg"
+                                    <ref
                                         target="https://babel.hathitrust.org/cgi/pt?id=uva.x002588168&amp;seq=102"
                                         >No. 610</ref>, and on the data of the <ref
                                         target="http://aleph.nli.org.il:80/F/?func=direct&amp;doc_number=000089752&amp;local_base=NNLMSS"
@@ -139,6 +177,9 @@
                         <surrogates>
                             <bibl>
                                 <idno n="MSS R.R. Film No." type="microfilm">F 20200</idno>
+                            </bibl>
+                            <bibl>
+                                <idno n="S.F. Or" type="microfilm">661</idno>
                             </bibl>
                         </surrogates>
                         <listBibl>
