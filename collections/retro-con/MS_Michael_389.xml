@@ -40,7 +40,7 @@
                   <idno>MS. Michael 389</idno>
                <altIdentifier type="other"><idno type="Neubauer">2036</idno></altIdentifier></msIdentifier>
                <msContents>
-               <msItem n="1" source="#neubauer"><title source="#neubauer">בית אלים. Mosheh ben Barukh al-Mosnino’s comm. according to מראה האופנים</title></msItem><msItem n="2" source="#neubauer"><title source="#neubauer">FoL 61. His שער השמים, a comm, on Purbach’s ‘Theorica Novae Planetarum’</title></msItem></msContents>
+               <msItem n="1" source="#neubauer"><title source="#neubauer">בית אלים. Mosheh ben Barukh al-Mosnino’s comm. according to מראה האופנים</title></msItem><msItem n="2" source="#neubauer"><title source="#neubauer"><locus>Fol 61</locus> His שער השמים, a comm, on Purbach’s ‘Theorica Novae Planetarum’</title></msItem></msContents>
                <physDesc>
                   <objectDesc form="codex">
                      <supportDesc material="chart">

@@ -40,7 +40,7 @@
                   <idno>MS. Michael 516</idno>
                <altIdentifier type="other"><idno type="Neubauer">1401</idno></altIdentifier></msIdentifier>
                <msContents>
-               <msItem source="#neubauer"><title source="#neubauer">Continuation of above, two parts: חכמת הנפש והוא חכמת הנפש העיונית</title></msItem></msContents>
+                  <msItem source="#neubauer"><note>Continuation of 1400</note><title source="#neubauer">two parts: חכמת הנפש והוא חכמת הנפש העיונית</title></msItem></msContents>
                <physDesc>
                   <objectDesc form="codex">
                      <supportDesc>
