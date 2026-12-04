@@ -81,15 +81,16 @@
                                     >Mishneh Torah</hi>: Sefer Neziḳin (<locus>ff. 1v-53r</locus>),
                                 Sefer Ḳinyan (<locus>ff. 60v-128v</locus>), and Sefer Shofṭim
                                     (<locus>ff. 145r-293v</locus>).</note>
-                            <note>Each of the books is followed by responsa on the subjects treated
-                                in the book, chiefly of <persName key="person_89860273">Meir of
+                            <note>Each of the books is followed by responsa on the topics discussed
+                                in the book, mainly those by <persName key="person_89860273">Meir of
                                     Rothenburg</persName>; these are found on <locus>ff.
                                     53v-60v</locus>, <locus>ff. 129r-144v</locus>, and <locus>ff.
                                     294r-303v</locus> respectively.</note>
                             <note>Contains the <hi rend="italic">Haggahot Maimuniyyot <foreign
-                                        xml:lang="he">הגהות מיימוניות</foreign></hi>, which has been
-                                copied in small text blocks which are incorporated within the two
-                                main text columns.</note>
+                                        xml:lang="he">הגהות מיימוניות</foreign></hi> by <persName
+                                    key="person_7121">Meir ha-Kohen <foreign xml:lang="he">מאיר
+                                        הכהן</foreign></persName>, which was copied into small text
+                                blocks incorporated within the two main text columns.</note>
                             <textLang mainLang="he">Hebrew</textLang>
                         </msItem>
                     </msContents>
@@ -117,11 +118,11 @@
                                 Neziḳin; both the thin borders of the panel and the letters are
                                 gilded. The background is painted pink and green, with delicate
                                 penwork vinescrolls drawn in black and white ink. The style of the
-                                decoration can be dated to the mid- or late-fourteenth century,
-                                making it roughly contemporary to the copying of the text; however,
-                                the fact that the text does not follow the panel directly, but
-                                begins on the verso, might indicate that the decoration was added
-                                somewhat later.</p>
+                                decoration can be dated to the late-fourteenth or early-fifteenth
+                                century, making it roughly contemporary to the copying of the text;
+                                however, the fact that the text does not follow the panel directly,
+                                but begins on the verso, indicates that the decoration was probably
+                                added somewhat later.</p>
                         </decoDesc>
                         <bindingDesc>
                             <p>Smooth dark brown leather on thick wooden boards. On the spine, the
@@ -129,8 +130,8 @@
                                 the Uri number (CC) have been painted in white.</p>
                             <condition>The original decorated metal frames and central bosses on the
                                 right and left boards are now missing. The two clasps are also
-                                mostly absent, except for the square metal plates holding the straps
-                                (now trimmed away) in place on the left board. </condition>
+                                mostly missing, except for the square metal plates which once held
+                                the leather straps in place on the left board.</condition>
                         </bindingDesc>
                     </physDesc>
                     <history>
@@ -148,20 +149,19 @@
                     <additional>
                         <adminInfo>
                             <recordHist>
-                                <source> Manuscript description based on <bibl>Catalogue of the
-                                        Hebrew Manuscripts in the Bodleian Library, vol. I, by Adolf
-                                        Neubauer, Oxford 1886, </bibl>
-                                    <ref
+                                <source>Manuscript description based on <title>Catalogue of the
+                                        Hebrew Manuscripts in the Bodleian Library </title>, vol. I,
+                                    by Adolf Neubauer, Oxford 1886, <ref
                                         target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015034251762&amp;seq=105"
-                                        >No. 610 </ref>, <bibl>Catalogue of the Hebrew manuscripts
-                                        in the Bodleian Library; Supplement of Addenda and
-                                        Corrigenda to Vol. I, </bibl>
+                                        >No. 610</ref>, and <title>Catalogue of the Hebrew
+                                        manuscripts in the Bodleian Library; Supplement of Addenda
+                                        and Corrigenda to Vol. I, </title>
                                     <ref
                                         target="https://babel.hathitrust.org/cgi/pt?id=uva.x002588168&amp;seq=102"
                                         >No. 610</ref>, and on the data of the <ref
                                         target="http://aleph.nli.org.il:80/F/?func=direct&amp;doc_number=000089752&amp;local_base=NNLMSS"
                                         >Institute of Microfilmed Hebrew Manuscripts</ref>, National
-                                    Library of Israel with additional enhancements by the
+                                    Library of Israel, with additional enhancements by the
                                     cataloguer. </source>
                             </recordHist>
                             <availability status="restricted">
