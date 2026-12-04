@@ -6,13 +6,17 @@
         <fileDesc>
             <titleStmt>
                 <title>Digital description of MS. Pococke 229</title>
+                <respStmt xml:id="ZB">
+                    <resp when="2016">Cataloguer</resp>
+                    <name type="person">Zsofia Buda</name>
+                </respStmt>
                 <respStmt xml:id="BW">
                     <resp when="2024">Cataloguer</resp>
                     <persName>Benjamin Whittle</persName>
                 </respStmt>
-                <respStmt xml:id="ZB">
-                    <resp when="2016">Cataloguer</resp>
-                    <name type="person">Zsofia Buda</name>
+                <respStmt xml:id="CP">
+                    <resp when="2026">Cataloguer</resp>
+                    <persName>Celeste Pan</persName>
                 </respStmt>
             </titleStmt>
             <publicationStmt>
