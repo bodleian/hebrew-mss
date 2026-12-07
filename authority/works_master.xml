@@ -23,6 +23,7 @@
                <ref target="MS_Arch_Selden_A_4-item1"/>
                <!-- ../../hebrew-mss/collections/MS_Arch_Selden_A_4.xml#MS_Arch_Selden_A_4-item1 -->
                <textLang mainLang="he"/>
+            </bibl>
             <bibl xml:id="work_3391">
                <title type="uniform">Sefer ha-ʾOt</title>
                <title type="variant" xml:lang="he">ספר האות</title>
@@ -31,24 +32,28 @@
                <ref target="MS_Reggio_55-item7"/>
                <!-- ../../hebrew-mss/collections/MS_Reggio_55.xml#MS_Reggio_55-item7 -->
                <textLang mainLang="he"/>
+            </bibl>
             <bibl xml:id="work_3390">
                <title type="uniform">Targum Sheni on Esther: in Hebrew</title>
                <title type="variant" xml:lang="he">תרגום שני לאסתר מתורגם לעברית</title>
                <ref target="MS_Reggio_55-item6"/>
                <!-- ../../hebrew-mss/collections/MS_Reggio_55.xml#MS_Reggio_55-item6 -->
                <textLang mainLang="he"/>
+            </bibl>
             <bibl xml:id="work_3389">
                <title type="uniform">Masoretic Mnemonics (Simanim) in Aramaic</title>
                <title type="variant" xml:lang="he">סימני המסרה בלשון ארמי</title>
                <ref target="MS_Reggio_55-item3"/>
                <!-- ../../hebrew-mss/collections/MS_Reggio_55.xml#MS_Reggio_55-item3 -->
                <textLang mainLang="he" otherLangs="jpa"/>
+            </bibl>
             <bibl xml:id="work_3388">
                <title type="uniform">Magen Nashim</title>
                <title type="variant" xml:lang="he">מגן נשים</title>
                <ref target="MS_Reggio_55-item2"/>
                <!-- ../../hebrew-mss/collections/MS_Reggio_55.xml#MS_Reggio_55-item2 -->
                <textLang mainLang="he" otherLangs="ita"/>
+            </bibl>
             <bibl xml:id="work_3387">
                <title type="uniform">Dvar Shmuʾel</title>
                <title type="variant" xml:lang="he">דבר שמואל</title>
@@ -63,7 +68,7 @@
                <!-- ../../hebrew-mss/collections/MS_Reggio_55.xml#MS_Reggio_55-item1 -->
                <textLang mainLang="he"/>
             </bibl>
-            <bibl xml:id="work_3386">
+            <bibl xml:id="work_3386a">
                <title type="uniform">Sefer Turgeman</title>
                <title type="variant" xml:lang="he">ספר תורגמן</title>
                <ref target="MS_Reggio_15-item1"/>
