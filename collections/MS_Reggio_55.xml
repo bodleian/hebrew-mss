@@ -1,0 +1,476 @@
+<?xml-model href="https://raw.githubusercontent.com/msdesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/msdesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0"
+   xml:id="manuscript_2251">
+   <teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+      <fileDesc>
+         <titleStmt>
+            <title>MS. Reggio 55</title>
+            <respStmt xml:id="AH">
+               <resp>Encoding</resp>
+               <persName>Alex Hitchman</persName>
+            </respStmt>
+            <respStmt xml:id="CP">
+               <resp when="2026">Cataloguer</resp>
+               <persName>Celeste Pan</persName>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>TEI P5</edition>
+         </editionStmt>
+         <publicationStmt>
+            <publisher>Special Collections, Bodleian Libraries</publisher>
+            <address>
+               <orgName type="department">Special Collections</orgName>
+               <orgName type="unit">Bodleian Libraries</orgName>
+               <orgName type="institution">University of Oxford</orgName>
+               <street>Weston Library, Broad Street</street>
+               <settlement>Oxford</settlement>
+               <postCode>OX1 3BG</postCode>
+               <country>United Kingdom</country>
+            </address>
+            <distributor>
+               <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
+            </distributor>
+            <idno type="msID">MS_Reggio_55</idno>
+            <idno type="catalogue">Hebrew</idno>
+            <idno type="collection">Stub Files</idno>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc xml:lang="en">
+               <msIdentifier>
+                  <country>United Kingdom</country>
+                  <region type="county">Oxfordshire</region>
+                  <settlement>Oxford</settlement>
+                  <institution>Oxford University</institution>
+                  <repository>Bodleian Library</repository>
+                  <collection>Reggio Collection</collection>
+                  <idno>MS. Reggio 55</idno>
+                  <altIdentifier type="other">
+                     <idno type="Neubauer">2251</idno>
+                  </altIdentifier>
+                  <altIdentifier type="internal">
+                     <idno type="SCN">24385</idno>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents> </msContents>
+               <physDesc>
+                  <objectDesc form="codex">
+                     <supportDesc material="chart">
+                        <support>paper</support>
+                        <extent n="206">ff. 209 <dimensions type="leaf" unit="mm">
+                              <height>141-150</height>
+                              <width>95-102</width>
+                           </dimensions>
+                           <note>There is some variation across the dimensions of the different
+                              textual units. The upper and lower limits are indicated
+                           above.</note></extent>
+                        <foliation><locus>F. 35</locus> is threefold (now numbered <locus>ff. 35(i),
+                              35(ii) and 35(iii)</locus>).</foliation>
+                        <condition><p>One half of <locus>f. 109</locus> is deeply stained; this
+                              affects the legibility of some parts of the text.</p></condition>
+                     </supportDesc>
+                  </objectDesc>
+                  <bindingDesc>
+                     <p>Paper (now an olive brown colour) over thin pasteboards. The number 55 is
+                        written in ink at the base of the spine. A slip of paper bearing the same
+                        handwritten number in Roman numerals (LV) is glued to the top of the
+                        spine.</p>
+                     <condition>Some leaves in <idno type="part">No. 4</idno> have become partly
+                        loose. </condition>
+                  </bindingDesc>
+               </physDesc>
+               <history>
+                  <acquisition>It belonged to <persName key="person_67197037">Isaac Samuel
+                        Reggio</persName>'s <date calendar="#Gregorian">(1784-1855)</date> library,
+                     which was purchased <hi rend="italic">en bloc</hi> by the Bodleian Library in
+                        <date calendar="#Gregorian">1853</date>.</acquisition>
+               </history>
+               <additional>
+                  <adminInfo>
+                     <recordHist>
+                        <source>Manuscript description based on <title>Catalogue of the Hebrew
+                              Manuscripts in the Bodleian Library</title>, vol. I, by Adolf
+                           Neubauer, Oxford 1886, <ref
+                              target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015034251762&amp;seq=439"
+                              >no. 2251</ref>, and <title>Catalogue of the Hebrew manuscripts in the
+                              Bodleian Library; Supplement of Addenda and Corrigenda to Vol.
+                              I,</title>
+                           <ref
+                              target="https://babel.hathitrust.org/cgi/pt?id=uva.x002588168&amp;seq=269"
+                              >no. 2251</ref>, and on the data of the Institute of Microfilmed
+                           Hebrew Manuscripts, National Library of Israel with additional
+                           enhancements by the cataloguer.</source>
+                     </recordHist>
+                  </adminInfo>
+                  <surrogates>
+                     <bibl>
+                        <idno n="MSS R.R. Film No." type="microfilm">F 20534</idno>
+                     </bibl>
+                     <bibl>
+                        <idno n="S.F. Or" type="microfilm">1018</idno>
+                     </bibl></surrogates>
+                  <listBibl>
+                     <bibl xml:id="neubauer">Neubauer, Adolf, <hi rend="italic">Catalogue of the
+                           Hebrew Manuscripts in the Bodleian Library</hi> (Oxford, 1886), <ref
+                           target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015034251762&amp;seq=439"
+                           >no. 2251.</ref></bibl>
+                     <bibl xml:id="beit-arie">Beit-Arié, Malachi and R.A. May (eds), <hi
+                           rend="italic">Catalogue of the Hebrew manuscripts in the Bodleian
+                           Library; Supplement of Addenda and Corrigenda to Vol. I</hi> (A.
+                        Neubauer’s Catalogue) (Oxford: Clarendon Press, 1994), <ref
+                           target="https://babel.hathitrust.org/cgi/pt?id=uva.x002588168&amp;seq=269"
+                           >no. 2251.</ref></bibl>
+                     <bibl>Kaufmann, David, 'Leone de Sommi Portaleone (1527-92), Dramatist and
+                        Founder of a Synagogue at Mantua', <hi rend="italic">The Jewish Quarterly
+                           Review 10:3</hi> (1898), pp. 445-461.</bibl>
+                     <bibl>Brown, Kenneth and Mariano Gómez Aranda, 'A New Collection of
+                        Seventeenth-Century Spanish and Portuguese Poetry from Italy and its
+                        Sephardic Connection', <hi rend="italic">Romance Philology 52</hi> (1998),
+                        pp. 45-70.</bibl>
+                  </listBibl>
+               </additional>
+
+               <msPart>
+                  <msIdentifier>
+                     <altIdentifier>
+                        <idno type="part">No. 1 (ff. 1r-17r)</idno>
+                     </altIdentifier>
+                  </msIdentifier>
+                  <msContents>
+                     <msItem n="1">
+                        <title>Collection of halakhic and liturgical material</title>
+                        <note>This item is made up of two distinct textual units. <locus>Ff.
+                              1r-12r</locus> contains several halakhic items on the laws of <hi
+                              rend="italic">sheḥita</hi> and <hi rend="italic">terefah</hi>,
+                           including an abridgement to <persName key="person_7103">Ishmael ben
+                              Abraham Isaac ha-Kohen</persName>'s <hi rend="italic">Ḳitsur Hilkhot
+                              Treifot <foreign xml:lang="he">קצור הלכות טריפות</foreign></hi> which
+                           is found at the end of vol. 2 of his responsa collection <title
+                              key="work_3386">Zeraʿ Emet <foreign xml:lang="he">זרע
+                              אמת</foreign></title> (Livorno, 1796) (<locus>ff. 1r-6r</locus>),
+                           brief indices to the responsa contained in both volumes (<locus>ff.
+                              6v-11v</locus>), and an abridgement of <persName key="person_7104"
+                              >Samuel ben Abraham Aboab</persName>'s responsum no. 352 in his <title
+                              key="work_3387">Dvar Shmuʾel <foreign xml:lang="he">דבר
+                                 שמואל</foreign></title> (<locus>f. 12r</locus>). <locus>Ff.
+                              13r-17r</locus> contains some prayers to be recited in the cemetery,
+                           attributed to <persName key="person_301948260">Eleazar ben Judah of
+                              Worms</persName>.</note>
+                        <textLang mainLang="he">Hebrew</textLang>
+                     </msItem>
+                  </msContents>
+                  <physDesc>
+                     <handDesc>
+                        <summary>Sephardic semi-cursive, Italian cursive and square
+                           scripts</summary>
+                        <handNote>It appears that the portions of the text in Sephardic semi-cursive
+                           and Italian cursive scripts were copied by the same scribe, while a
+                           different scribe copied the square script portion of the prayers
+                              (<locus>ff. 13r-15r) which is also the only portion of the text with
+                              vocalisation.</locus></handNote>
+                     </handDesc>
+                  </physDesc>
+                  <history>
+                     <origin><origPlace>[Italy</origPlace>
+                        <origDate calendar="#Gregorian" notBefore="1775" notAfter="1825">c.
+                           1800]</origDate></origin>
+                  </history>
+               </msPart>
+               <msPart>
+                  <msIdentifier>
+                     <altIdentifier>
+                        <idno type="part">No. 2 (ff. 18r-35(iii)v)</idno>
+                     </altIdentifier>
+                  </msIdentifier>
+                  <msContents>
+                     <msItem n="2">
+                        <title xml:lang="he-Latn-x-lc" key="work_3388">Magen Nashim</title>
+                        <title xml:lang="he" key="work_3388">מגן נשים</title>
+                        <author key="person_7105">
+                           <persName>Sommi, Leone de', approximately 1525-approximately
+                              1590</persName>
+                           <persName xml:lang="he">יהודה בן יצחק סומו משער אריה</persName>
+                        </author>
+                        <note>A poem in praise of women, addressed to <persName key="person_7107"
+                              >Hannah of Rieti <foreign xml:lang="he">חנה
+                              מריאיטי</foreign></persName>, wife of <persName key="person_7108"
+                              >Reʾuven Sullam <foreign xml:lang="he">ראובן
+                           סלם</foreign></persName>.</note>
+                        <note>The body of the poem is in 8-line stanzas made up of both Hebrew and
+                           Italian lines. The lines are patterned as follows: one line of Hebrew;
+                           one line of Italian; one line of Hebrew; two lines each of Italian and
+                           Hebrew; one line of Italian. The rhyme scheme is ABABBCCD.</note>
+                        <note>The poem is followed by a poetic dialogue (in Hebrew) between a woman
+                           named <persName>Dvorah <foreign xml:lang="he">דבורה</foreign></persName>
+                           and <persName key="person_7106">Jacob Fano <foreign xml:lang="he">יעקב
+                                 מפאנו</foreign></persName>, who had earlier written a satirical
+                           poetic retort to Leone de' Sommi's poem entitled <title>Shilṭei
+                              ha-Giborim <foreign xml:lang="he">שלטי הגבורים</foreign></title>
+                           (which is not included here), on <locus>ff. 33v-35(iii)r</locus>.</note>
+                        <textLang mainLang="he" otherLangs="ita">Hebrew and Italian</textLang>
+                     </msItem>
+                  </msContents>
+                  <physDesc>
+                     <handDesc>
+                        <summary>Sephardic semi-cursive script; Italian humanist minuscule</summary>
+                        <handNote>The Hebrew and Italian portions were most likely copied by the
+                           same scribe, who had extremely beautiful and refined handwritings across
+                           both scripts.</handNote>
+                     </handDesc>
+                  </physDesc>
+                  <history>
+                     <origin><origPlace>[Italy</origPlace><origDate calendar="#Gregorian"
+                           notBefore="1545" notAfter="1585">c. 1560 (watermarks similar to Briquet
+                           no. 5930, dated 1560)]</origDate></origin>
+                     <provenance><p>On <locus>f. 35(iii)v</locus>, a censorship certificate by
+                              <persName key="person_2606156677155533770002">Luigi da
+                              Bologna</persName>, dated <date calendar="#Gregorian"
+                           >(15)99</date>.</p></provenance>
+                  </history>
+               </msPart>
+               <msPart>
+                  <msIdentifier>
+                     <altIdentifier>
+                        <idno type="part">No. 3 (ff. 36r-47v)</idno>
+                     </altIdentifier>
+                  </msIdentifier>
+                  <msContents>
+                     <msItem n="3">
+                        <title key="work_3389">Masoretic Mnemonics (Simanim) in Aramaic</title>
+                        <title xml:lang="he" key="work_3389">סימני המסרה בלשון ארמי</title>
+                        <title xml:lang="he-Latn-x-lc">Simanei hamsorah bilshon arami</title>
+                        <note>A collection of Aramaic mnemonics (<hi rend="italic">simanim</hi>) for
+                           masoretic lists, accompanied by shortened versions of the corresponding
+                           biblical verse (where the relevant word is found) in Hebrew. Each Hebrew
+                           verse is represented by one Aramaic word in the mnemonic. The mnemonics
+                           are arranged in biblical order, according to the position of the first
+                           Hebrew verse cited.</note>
+                        <note>On <locus>f. 49r-v</locus>, a few further masoretic notes.</note>
+                        <textLang mainLang="he" otherLangs="jpa">Hebrew and Jewish Palestinian
+                           Aramaic</textLang>
+                     </msItem>
+                  </msContents>
+                  <physDesc>
+                     <handDesc>
+                        <summary>square script</summary>
+                        <handNote>The Aramaic mnemonics are copied in a calligraphic square script
+                           which imitates Sephardi-derived fonts used in printed books; the Hebrew
+                           citations are in a small, non-calligraphic square script. The additions
+                           on <locus>f. 49</locus> appear to be by the same scribe, but these are in
+                           a much more informal semi-cursive hand.</handNote>
+                     </handDesc>
+                  </physDesc>
+                  <history>
+                     <origin><origPlace>[Italy</origPlace>
+                        <origDate calendar="#Gregorian" notBefore="1775" notAfter="1825">c.
+                           1800]</origDate></origin>
+                  </history>
+               </msPart>
+               <msPart>
+                  <msIdentifier>
+                     <altIdentifier>
+                        <idno type="part">No. 4 (ff. 51r-96v)</idno>
+                     </altIdentifier>
+                  </msIdentifier>
+                  <msContents>
+                     <msItem n="4">
+                        <title>Notebook</title>
+                        <title xml:lang="he">פנקס רשימות</title>
+                        <title xml:lang="he-Latn-x-lc">Pinḳas Reshimot</title>
+                        <author key="person_7109">
+                           <persName>Shlomoh b. Yehudah Abudiente</persName>
+                           <persName xml:lang="he">שלמה בן יהודה אבודינטי</persName>
+                        </author>
+                        <note>The personal notebook of <persName key="person_7109">Shlomoh b.
+                              Yehudah Abudiente</persName>, containing predominantly poetic pieces
+                           in Hebrew and Spanish (by <persName key="person_7109">Shlomoh
+                              Abudiente</persName> himself and his contemporaries) which are
+                           interspersed with liturgical and homiletic segments, Hebrew-Spanish
+                           glossaries, lists of words with similar vowel patterns, calculations,
+                           doodles, diagrams and many pen-trials.</note>
+                        <note>Most of the poems in Hebrew are devotional in nature, whereas those in
+                           Spanish and Portuguese (of which there is only one, on <locus>f.
+                              58v</locus>) are generaslly lyrics for secular songs; some of these
+                           are accompanied by lute or guitar tablature in a numeric format (see
+                           Brown and Gómez Aranda, 'A New Collection of Seventeenth-Century Spanish
+                           and Portuguese Poetry', pp. 52-3). The majority of the Spanish lyrics are
+                           written in Latin script, but several towards the end of the notebook are
+                           in Hebrew script (<locus>ff. 82v-84v</locus>).</note>
+                        <note>Many of the notes date explicitly to the years <date
+                              calendar="#Gregorian">1619-20</date>. Contemporaries of <persName
+                              key="person_7109">Shlomoh Abudiente</persName> mentioned in this
+                           notebook include <persName key="person_7113">Shmuʾel Masʿud <foreign
+                                 xml:lang="he">שמואל מסעוד</foreign></persName> of <placeName
+                              key="place_32">Venice</placeName>, <persName key="person_7110">Isaac
+                              Uziel <foreign xml:lang="he">יצחק עוזיאל</foreign></persName> of
+                              <placeName key="place_116">Amsterdam</placeName>, <persName
+                              key="person_7111">Saul Mortera <foreign xml:lang="he">שאול
+                                 מורטאר</foreign></persName>, <persName key="person_7114">Mosheh
+                              Montalto <foreign xml:lang="he">משה מונטיאלטו</foreign></persName>,
+                              <persName key="person_7115">Uriah ha-Levi <foreign xml:lang="he">אוריה
+                                 הלוי</foreign>
+                           </persName>, <persName key="person_7116">Avraham Pimienta (?) <foreign
+                                 xml:lang="he">אברהם פימיינטה</foreign></persName> of <placeName
+                              key="place_54">Fez</placeName>, <persName key="person_7117">David b.
+                              Aharon <foreign xml:lang="he">דוד בן אהרן</foreign></persName> of
+                              <placeName key="place_117">Corfu</placeName>, <persName
+                              key="person_7118">Yitsḥak Montalto <foreign xml:lang="he">יצחק
+                                 מונטיאלטו</foreign></persName>, <persName key="person_7112">Isaac
+                              Caro <foreign xml:lang="he">יצחק קארו</foreign></persName>, and
+                              <persName key="person_7119">Avraham Lombroso <foreign xml:lang="he"
+                                 >אברהם לומברוזו</foreign></persName>.</note>
+                        <textLang mainLang="he" otherLangs="spa por lad">Hebrew, Spanish and
+                           Portuguese</textLang>
+                     </msItem>
+                  </msContents>
+                  <physDesc>
+                     <handDesc>
+                        <summary>Sephardic semi-cursive and cursive script</summary>
+                        <handNote>There is a considerable degree of variation in both the Hebrew-
+                           and Latin-alphabet scripts used in this textual unit, but it is not
+                           impossible that they all came from the hand of the same scribe (Shlomoh
+                           Abudiente himself). The Latin scripts in particular ranged between a
+                           secretary script, an upright non-cursive mode, and a cursive mode that
+                           slants to the right.</handNote>
+                     </handDesc>
+                  </physDesc>
+                  <history>
+                     <origin><origPlace>[Amsterdam (ff. 53r, 57v, 85v) and Livorno (ff. 67r,
+                           92v)</origPlace><origDate calendar="#Gregorian" notBefore="1619"
+                           notAfter="1620">1619 (f. 66r)-1619/20 (ff. 52v, 67r,
+                        92v)]</origDate></origin>
+                  </history>
+               </msPart>
+               <msPart>
+                  <msIdentifier>
+                     <altIdentifier>
+                        <idno type="part">No. 5 (ff. 98r-108v)</idno>
+                     </altIdentifier>
+                  </msIdentifier>
+                  <msContents>
+                     <msItem n="5">
+                        <title>Laws of ritual slaughter</title>
+                        <title xml:lang="he">הלכות שחיטה</title>
+                        <title xml:lang="he-Latn-x-lc">Hilkhot Sheḥiṭa</title>
+                        <note>Comprised of two distinct texts. The first (<locus>ff.
+                              98r-105r</locus>) is attributed to <persName key="person_7120">Elhanan
+                              David Karmi</persName>; the second (<locus>ff. 105v-108v</locus>)
+                           contains no explicit attribution and takes the form of questions and
+                           answers.</note>
+                        <textLang mainLang="he">Hebrew</textLang>
+                     </msItem>
+                  </msContents>
+                  <physDesc>
+                     <handDesc>
+                        <summary>Italian cursive script</summary>
+                        <handNote>The two parts are in the hand of the same scribe, though the
+                           second part is more carelessly written compared to the first.</handNote>
+                     </handDesc>
+                  </physDesc>
+                  <history>
+                     <origin><origPlace>[Italy</origPlace><origDate calendar="#Gregorian"
+                           notBefore="1700" notAfter="1799">18th cent.?]</origDate></origin>
+                  </history>
+               </msPart>
+               <msPart>
+                  <msIdentifier>
+                     <altIdentifier>
+                        <idno type="part">No. 6 (ff. 109r-137r)</idno>
+                     </altIdentifier>
+                  </msIdentifier>
+                  <msContents>
+                     <msItem n="6">
+                        <title key="work_3390">Targum Sheni on Esther: in Hebrew</title>
+                        <title xml:lang="he" key="work_3390">תרגום שני לאסתר מתורגם לעברית</title>
+                        <title xml:lang="he-Latn-x-lc">Targum sheni le-ʾester meturgam
+                           le-ʿivrit</title>
+                        <note>At the beginning of the work, on <locus>f. 109r</locus>, the title is
+                           given as <foreign xml:lang="he">פי׳ תרגום שני של ארץ הקודש</foreign>.
+                           However, the second half of the title was retraced by a later hand, while
+                           the original is no longer legible.</note>
+                        <note>Includes some additional explanations.</note>
+                        <note>The text is divided into sections, each headed by section headings in
+                           square script. A list of section headings is provided at the end, at
+                              <locus>f. 137r</locus>.</note>
+                        <textLang mainLang="he">Hebrew</textLang>
+                     </msItem>
+                  </msContents>
+                  <physDesc>
+                     <handDesc>
+                        <handNote>Italian cursive script</handNote>
+                     </handDesc>
+                  </physDesc>
+                  <history>
+                     <origin><origPlace>[Italy</origPlace>
+                        <origDate calendar="#Gregorian" notBefore="1775" notAfter="1825">c.
+                           1800?]</origDate></origin>
+                  </history>
+               </msPart>
+               <msPart>
+                  <msIdentifier>
+                     <altIdentifier>
+                        <idno type="part">No. 7 (ff. 140r-209r)</idno>
+                     </altIdentifier>
+                  </msIdentifier>
+                  <msContents>
+                     <msItem n="7">
+                        <title key="work_3391">Sefer ha-ʾOt</title>
+                        <title xml:lang="he" key="work_3391">ספר האות</title>
+                        <author key="person_79054878">
+                           <persName>Abulafia, Abraham ben Samuel, 1240-approximately
+                              1292</persName>
+                           <persName xml:lang="he">אבולעפיה, אברהם בן שמואל</persName>
+                        </author>
+                        <note>The title page gives two titles for the work: first 'Sefer Zekharyahu
+                              <foreign xml:lang="he">ספר זכריהו</foreign>' (referring to an
+                           alternative name of the author), then the more common title, 'Sefer
+                           ha-ʾOt <foreign xml:lang="he">ספר האות</foreign>'. The latter title also
+                           appears at the end of the work (<locus>f. 208v</locus>)</note>
+                        <note>At the beginning of the work, a letter in Italian (<locus>f.
+                              140v</locus>) and the text of <hi rend="italic">Ha Lachma Anya</hi> (a
+                           declaration recited near the beginning of the Passover <hi rend="italic"
+                              >seder</hi> in both Aramaic and Italian (<locus>f.
+                           141v</locus>).</note>
+                        <textLang mainLang="he">Hebrew</textLang>
+                     </msItem>
+                  </msContents>
+                  <physDesc>
+                     <handDesc>
+                        <summary>Sephardic square script</summary>
+                        <handNote>Copied by <persName>Elḥanan Yeḥiel <foreign xml:lang="he">אלחנן
+                                 יחיאל</foreign></persName> of <placeName key="place_118"
+                              >Tossignano</placeName> (<foreign xml:lang="he">טוסינייאנו</foreign>)
+                           for his father, <persName>Moshe <foreign xml:lang="he"
+                              >משה</foreign></persName> of Tossignano.</handNote>
+                        <handNote>The Italian and Aramaic additions at the beginning of the work are
+                           by the same hand, datable to the late-sixteenth or early-seventeenth
+                           century.</handNote>
+                     </handDesc>
+                     <decoDesc>
+                        <decoNote>On the title page (<locus>f. 140r</locus>), an abstract
+                           round-arched doorway executed in monochrome penwork. The squares at the
+                           lower right and left corners are labelled '<foreign xml:lang="he">שערי
+                              חכמה</foreign>' and '<foreign xml:lang="he">שערי בינה</foreign>'
+                           respectively. At the top of the arch are labelled '<foreign xml:lang="he"
+                              >זה השער לה׳ צדיקים</foreign>' (from Psalm 118:20) and '<foreign
+                              xml:lang="he">פתחו לי שערי</foreign>' (from Psalm 118:19).</decoNote>
+                     </decoDesc>
+                  </physDesc>
+                  <history>
+                     <origin><origPlace>Ferrara</origPlace><origDate calendar="#Gregorian"
+                           when="1588">1588</origDate></origin>
+                  </history>
+               </msPart>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <revisionDesc>
+         <change> </change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <p><!--Body paragraph provided for validation and future transcription--></p>
+      </body>
+   </text>
+</TEI>
