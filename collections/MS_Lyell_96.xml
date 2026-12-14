@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/msdesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://raw.githubusercontent.com/msdesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0" xml:id="manuscript_1185">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0"
+   xml:id="manuscript_1185">
    <teiHeader xmlns="http://www.tei-c.org/ns/1.0">
       <fileDesc>
          <titleStmt>
-            <title></title>
-            
-            <respStmt>
-               <resp>Cataloguer</resp>
-               <persName></persName>
+            <title>MS. Lyell 96</title>
+            <respStmt xml:id="AH">
+               <resp when="2026">Encoding</resp>
+               <persName>Alex Hitchman</persName>
+            </respStmt>
+            <respStmt xml:id="CP">
+               <resp when="2026">Cataloguer</resp>
+               <persName>Celeste Pan</persName>
             </respStmt>
          </titleStmt>
          <editionStmt>
@@ -29,9 +33,8 @@
             <distributor>
                <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
             </distributor>
-            <idno type="msID"></idno>
+            <idno type="msID">MS_Lyell_96</idno>
             <idno type="catalogue">Hebrew</idno>
-            <idno type="collection"><!-- insert normalized form of collection --></idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc xml:lang="en">
@@ -41,86 +44,142 @@
                   <settlement>Oxford</settlement>
                   <institution>Oxford University</institution>
                   <repository>Bodleian Library</repository>
+                  <collection>Lyell Collection</collection>
                   <idno>MS. Lyell 96</idno>
                </msIdentifier>
                <msContents>
-                  <textLang mainLang="he">Hebrew</textLang>
-                  
+                  <summary>Oxford Tables: in Hebrew</summary>
                   <msItem>
+                     <title key="work_3397">Oxford Tables</title>
+                     <title xml:lang="he" key="work_3397">לוחות אוסוניאה</title>
+                     <title xml:lang="he-Latn-x-lc">Luḥot Osoniʾah</title>
+                     <author key="person_7129">
+                        <persName>William Batecombe</persName>
+                     </author>
+                     <respStmt>
+                        <resp>Hebrew translation by </resp>
+                        <persName key="person_7128">Finzi, Mordecai, -1474</persName>
+                        <persName xml:lang="he">מרדכי בן אברהם פינצי</persName>
+                     </respStmt>
+                     <note>A Hebrew translation of the Oxford Tables (also known as the <hi
+                           rend="italic">Tabule anglicane</hi>), originally computed by <persName
+                           key="person_7129">William Batecombe</persName> for the meridian of
+                           <placeName key="place_120">Oxford</placeName> in <date
+                           calendar="#Gregorian" when="1348">1348</date>.</note>
+                     <note><persName key="person_7128">Finzi</persName>'s translation, written in
+                           <placeName key="place_119">Mantua</placeName> in <date
+                           calendar="#Gregorian" when="1441">1441</date>, introduces various changes
+                        to the Latin original to make it usable at his location; this includes the
+                        adaptation of the radices of Oxford to the meridian of Mantua (see Chabás
+                        and Goldstein, 'Adaptations of the Oxford Tables', pp. 12-15).</note>
+                     <note>The tables proper (<locus>ff. 12v-74v</locus>) are preceded by <persName
+                           key="person_7128">Mordecai Finzi</persName>'s preface (<locus>f.
+                           3v</locus>) and his translation of the canon (<locus>ff. 4r-8r</locus>)
+                        and the radices (<locus>ff. 8v-11r</locus>).</note>
+                     <note>At the end of the canon (<locus>f. 8r</locus>), <persName
+                           key="person_7128">Finzi</persName> mentions having completed the
+                        translation with the help of a non-Jew.</note>
+                     <note>On <locus>f. 1r</locus>, a fragment (now stained and damaged, and at
+                        several points illegible) on the same subject. Scribbles and pen-trials in
+                        both Latin and Hebrew characters on <locus>f. 2r</locus>.</note>
+                     <note>On <locus>ff. 75r-81r</locus>, a series of unfinished tables in the
+                        scribal hand.</note>
+                     <textLang mainLang="he">Hebrew</textLang>
                   </msItem>
                </msContents>
                <physDesc>
                   <objectDesc form="codex">
                      <supportDesc material="perg">
                         <support>parchment</support>
-                        <extent>
-                        <dimensions unit="mm" type="leaf">    <height></height>
-                           <width></width>
-                        </dimensions>
-                           <dimensions unit="mm" type="text"><height></height><width></width></dimensions>
+                        <extent n="81">ff. 81 <dimensions type="leaf" unit="mm">
+                              <height>253</height>
+                              <width>180</width>
+                           </dimensions>
                         </extent>
-                        <foliation></foliation>
-                        <collation> </collation>
-                        <condition> </condition>
+                        <foliation>The versos are numbered according to a different system from the
+                           rectos (<locus>f. 3v</locus> is labelled '1', <locus>f. 4v</locus> is
+                           numbered '2', etc.). This description follows the numbering system used
+                           on the rectos.</foliation>
+                        <condition><p>Some worm damage on the first and last folios, the largest of
+                              which have been repaired. In the case of <locus>f. 1r</locus>, this,
+                              together with severe staining in a few places, have made some parts of
+                              the text illegible.</p>
+                           <p>On <locus>ff. 2, 3</locus>, roughly rectangular pieces of parchment
+                              have been cut away with a knife.</p></condition>
                      </supportDesc>
-                     <layoutDesc>
-                        <layout></layout>
-                     </layoutDesc>
                   </objectDesc>
-                  
                   <handDesc>
-                     <handNote>
-                      </handNote>
-                     
+                     <summary>Italian semi-cursive script</summary>
+                     <handNote>The main text is written in Italian semi-cursive script; the headings
+                        (in red) are in Italo-Sephardic square script.</handNote>
                   </handDesc>
                   <bindingDesc>
-                     <binding><p></p>
+                     <binding>
+                        <p>Beige paper over pasteboards, half-bound in fine-grained reddish-orange
+                           leather. Five raised double bands on the spine. The title (LUḤOTH),
+                           author’s name (MORDECAI FINZI) and the year of composition (5201 A.M.;
+                           1441 C.E.) are gold-tooled on the spine. </p>
+                        <p>The bookplate of <persName key="person_7122">James P. R. Lyell</persName>
+                           is found on the front pastedown.</p>
                      </binding>
                   </bindingDesc>
-                 
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>
-                
-                     </origPlace>
-                     <origDate when="1441" calendar="Gregorian">1441</origDate>
-              
+                     <origPlace key="place_119">Mantua</origPlace>
+                     <origDate calendar="#Gregorian" when="1441">1441</origDate>
                   </origin>
                   <provenance>
-              
-                  </provenance>
-             
-                  <acquisition>
-
-                  </acquisition>
+                     <p>Censorship certificate, now only faintly visible, by <persName
+                           key="person_2606156677155533770002">Luigi da Bologna</persName> in <date
+                           calendar="#Gregorian">1599</date> (<locus>f. 81v</locus>). Above this,
+                        there may have been another censorhsip certificate which has faded to the
+                        point of being illegible.</p>
+                     <p>In <date calendar="#Gregorian" when="1945">1945</date>, the manuscript was
+                        acquired by <persName key="person_7122">James P. R. Lyell</persName> from
+                           <persName key="person_7125">Albi Rosenthal</persName>.</p></provenance>
+                  <acquisition>This manuscript was among the 100 medieval manuscripts bequeathed by
+                        <persName key="person_7122">James P. R. Lyell</persName> (1871-1948) to the
+                     Bodleian Library in <date calendar="#Gregorian" when="1949"
+                     >1949</date>.</acquisition>
                </history>
                <additional>
                   <adminInfo>
                      <recordHist>
-                        <source>
-                           Manuscript description based on <title>Catalogue of the collection of medieval manuscripts bequeathed to the Bodleian Library, Oxford by James P. R. Lyell</title>, compiled by Albinia de la Mare, Oxford 1971, <ref>no. 96</ref>
-                        </source>
+                        <source> Manuscript description based on <title>Catalogue of the collection
+                              of medieval manuscripts bequeathed to the Bodleian Library, Oxford by
+                              James P. R. Lyell</title>, compiled by Albinia de la Mare, Oxford
+                           1971, <ref>no. 96</ref>, and on the data of the Institute of Microfilmed
+                           Hebrew Manuscripts, National Library of Israel with additional
+                           enhancements by the cataloguer. </source>
                      </recordHist>
                   </adminInfo>
                   <surrogates>
                      <bibl>
-                        <idno n="MSS R.R. Film No." type="microfilm"></idno>
+                        <idno n="MSS R.R. Film No." type="microfilm">F 24827</idno>
+                     </bibl>
+                     <bibl>
+                        <idno n="S.F. Or" type="microfilm">1104</idno>
                      </bibl>
                   </surrogates>
                   <listBibl>
-                     <bibl xml:id="delaMare">de la Mare, Albinia, <hi rend="italic">Catalogue of the collection of medieval manuscripts bequeathed to the Bodleian Library, Oxford, by James P. R. Lyell</hi> (Oxford, 1971), <ref target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015079922491&amp;seq=313">no. 96.</ref></bibl>
+                     <bibl xml:id="delaMare">de la Mare, Albinia, <hi rend="italic">Catalogue of the
+                           collection of medieval manuscripts bequeathed to the Bodleian Library,
+                           Oxford, by James P. R. Lyell</hi> (Oxford, 1971), <ref
+                           target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015079922491&amp;seq=313"
+                           >no. 96.</ref></bibl>
+                     <bibl>Chabás, José, and Bernard R Goldstein, 'Adaptations of the Oxford Tables
+                        to Paris, Mantua, and Louvain', <hi rend="italic">Journal for the History of
+                           Astronomy 49:1</hi> (2018), pp. 99-115.</bibl>
                   </listBibl>
                </additional>
             </msDesc>
          </sourceDesc>
       </fileDesc>
       <revisionDesc>
-         <change>
-            
-         </change>
+         <change> </change>
       </revisionDesc>
-</teiHeader>
+   </teiHeader>
    <text>
       <body>
          <p><!--Body paragraph provided for validation and future transcription--></p>

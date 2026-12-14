@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/msdesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://raw.githubusercontent.com/msdesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0" xml:id="manuscript_1188">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0"
+   xml:id="manuscript_1188">
    <teiHeader xmlns="http://www.tei-c.org/ns/1.0">
       <fileDesc>
          <titleStmt>
-            <title></title>
-            
-            <respStmt>
-               <resp>Cataloguer</resp>
-               <persName></persName>
+            <title>MS. Lyell 99</title>
+            <respStmt xml:id="AH">
+               <resp when="2026">Encoding</resp>
+               <persName>Alex Hitchman</persName>
+            </respStmt>
+            <respStmt xml:id="CP">
+               <resp when="2026">Cataloguer</resp>
+               <persName>Celeste Pan</persName>
             </respStmt>
          </titleStmt>
          <editionStmt>
@@ -29,9 +33,8 @@
             <distributor>
                <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
             </distributor>
-            <idno type="msID"></idno>
+            <idno type="msID">MS_Lyell_99</idno>
             <idno type="catalogue">Hebrew</idno>
-            <idno type="collection"><!-- insert normalized form of collection --></idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc xml:lang="en">
@@ -41,86 +44,102 @@
                   <settlement>Oxford</settlement>
                   <institution>Oxford University</institution>
                   <repository>Bodleian Library</repository>
+                  <collection>Lyell Collection</collection>
                   <idno>MS. Lyell 99</idno>
                </msIdentifier>
                <msContents>
-                  <textLang mainLang="he">Hebrew</textLang>
-                  
-                  <msItem>
+                  <msItem n="1">
+                     <title key="work_3393">Siddur according to the Ashkenazic rite</title>
+                     <title xml:lang="he" key="work_3393">סדור מנהג אשכנז</title>
+                     <note>The first half of the manuscript contains prayers for weekdays and
+                        Sabbath (including <hi rend="italic">Pirkei Avot</hi> and the Passover <hi
+                           rend="italic">haggadah</hi>) (<locus>ff. 2r-137v</locus>); this is
+                        followed by a section containing liturgical substitutions and insertions for
+                        festivals and other special occasions throughout the year (<locus>ff.
+                           137v-264v</locus>).</note>
+                     <textLang mainLang="he">Hebrew</textLang>
                   </msItem>
                </msContents>
                <physDesc>
                   <objectDesc form="codex">
                      <supportDesc material="perg">
                         <support>parchment</support>
-                        <extent>
-                        <dimensions unit="mm" type="leaf">    <height></height>
-                           <width></width>
-                        </dimensions>
-                           <dimensions unit="mm" type="text"><height></height><width></width></dimensions>
+                        <extent n="264">ff. 264 <dimensions type="leaf" unit="mm">
+                              <height>77</height>
+                              <width>56</width>
+                           </dimensions>
                         </extent>
-                        <foliation></foliation>
-                        <collation> </collation>
-                        <condition> </condition>
                      </supportDesc>
-                     <layoutDesc>
-                        <layout></layout>
-                     </layoutDesc>
                   </objectDesc>
-                  
                   <handDesc>
-                     <handNote>
-                      </handNote>
-                     
+                     <handNote>Italo-Ashkenazic square script</handNote>
                   </handDesc>
+                  <decoDesc>
+                     <p>The manuscript is richly decorated. Apart from the three painted initial
+                        word panels (<locus>ff. 2r, 76v, 163v</locus>), there are also 20 painted
+                        scenes on the margins; with only one exception (<locus>f. 137v</locus>),
+                        these are illustrations to the <hi rend="italic">haggadah</hi> (<locus>ff.
+                           75v-91v</locus>).</p>
+                  </decoDesc>
                   <bindingDesc>
-                     <binding><p></p>
-                     </binding>
+                     <p>Smooth black leather over thin paper boards. Highly decorative silver
+                        cornerpieces and clasps, featuring Gothic-inspired window tracery designs.
+                        With gilded and gauffered edges, and brocade endpapers printed with a
+                        brown-and-gold floral pattern. The bookplate of <persName key="person_7122"
+                           >James P. R. Lyell</persName> is glued to the back pastedown.</p>
                   </bindingDesc>
-                 
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>
-                
-                     </origPlace>
-                     <origDate when="1410" calendar="Gregorian">c. 1410</origDate>
-              
+                     <origPlace>[Italy</origPlace>
+                     <origDate calendar="#Gregorian" notBefore="1385" notAfter="1435">c.
+                        1410]</origDate>
                   </origin>
-                  <provenance>
-              
-                  </provenance>
-             
-                  <acquisition>
-
-                  </acquisition>
+                  <provenance><p>On <locus>f. 1v</locus>, an ownership inscription by
+                           <persName>Moshe Ḥafets <foreign xml:lang="he">משה
+                           חפץ</foreign></persName> recording his purchase of the book in <date
+                           calendar="#Gregorian" when="1699">1699</date>.</p>
+                     <p>In <date calendar="#Gregorian" when="1943">1943</date>, the manuscript was
+                        acquired by <persName key="person_7122">James P. R. Lyell</persName> from
+                        Maggs Bros. Ltd.</p></provenance>
+                  <acquisition>This manuscript was among the 100 medieval manuscripts bequeathed by
+                        <persName key="person_7122">James P. R. Lyell</persName> (1871-1948) to the
+                     Bodleian Library in <date calendar="#Gregorian" when="1949"
+                     >1949</date>.</acquisition>
                </history>
                <additional>
                   <adminInfo>
                      <recordHist>
-                        <source>
-                           Manuscript description based on <title>Catalogue of the collection of medieval manuscripts bequeathed to the Bodleian Library, Oxford by James P. R. Lyell</title>, compiled by Albinia de la Mare, Oxford 1971, <ref>no. 99</ref>
-                        </source>
+                        <source> Manuscript description based on <title>Catalogue of the collection
+                              of medieval manuscripts bequeathed to the Bodleian Library, Oxford by
+                              James P. R. Lyell</title>, compiled by Albinia de la Mare, Oxford
+                           1971, <ref>no. 99</ref>, and on the data of the Institute of Microfilmed
+                           Hebrew Manuscripts, National Library of Israel with additional
+                           enhancements by the cataloguer. </source>
                      </recordHist>
                   </adminInfo>
                   <surrogates>
                      <bibl>
-                        <idno n="MSS R.R. Film No." type="microfilm"></idno>
+                        <idno n="MSS R.R. Film No." type="microfilm">F 24830</idno>
                      </bibl>
+                     <bibl>                        <idno n="S.F. Or" type="microfilm">372,
+                           1104</idno>                     </bibl>
                   </surrogates>
                   <listBibl>
-                     <bibl xml:id="delaMare">de la Mare, Albinia, <hi rend="italic">Catalogue of the collection of medieval manuscripts bequeathed to the Bodleian Library, Oxford, by James P. R. Lyell</hi> (Oxford, 1971), <ref target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015079922491&amp;seq=314">no. 99.</ref></bibl>
+                     <bibl xml:id="delaMare">de la Mare, Albinia, <hi rend="italic">Catalogue of the
+                           collection of medieval manuscripts bequeathed to the Bodleian Library,
+                           Oxford, by James P. R. Lyell</hi> (Oxford, 1971), <ref
+                           target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015079922491&amp;seq=314"
+                           >no. 99.</ref></bibl>
                   </listBibl>
                </additional>
             </msDesc>
          </sourceDesc>
       </fileDesc>
       <revisionDesc>
-         <change>
-            
-         </change>
+         <change> </change>
       </revisionDesc>
-</teiHeader>
+   </teiHeader>
    <text>
       <body>
          <p><!--Body paragraph provided for validation and future transcription--></p>

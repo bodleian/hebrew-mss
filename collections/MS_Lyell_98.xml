@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/msdesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://raw.githubusercontent.com/msdesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0" xml:id="manuscript_1187">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0"
+   xml:id="manuscript_1187">
    <teiHeader xmlns="http://www.tei-c.org/ns/1.0">
       <fileDesc>
          <titleStmt>
-            <title></title>
-            
-            <respStmt>
-               <resp>Cataloguer</resp>
-               <persName></persName>
+            <title>MS. Lyell 98</title>
+            <respStmt xml:id="AH">
+               <resp when="2026">Encoding</resp>
+               <persName>Alex Hitchman</persName>
+            </respStmt>
+            <respStmt xml:id="CP">
+               <resp when="2026">Cataloguer</resp>
+               <persName>Celeste Pan</persName>
             </respStmt>
          </titleStmt>
          <editionStmt>
@@ -29,9 +33,8 @@
             <distributor>
                <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
             </distributor>
-            <idno type="msID"></idno>
+            <idno type="msID">MS_Lyell_98</idno>
             <idno type="catalogue">Hebrew</idno>
-            <idno type="collection"><!-- insert normalized form of collection --></idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc xml:lang="en">
@@ -41,86 +44,140 @@
                   <settlement>Oxford</settlement>
                   <institution>Oxford University</institution>
                   <repository>Bodleian Library</repository>
+                  <collection>Lyell Collection</collection>
                   <idno>MS. Lyell 98</idno>
                </msIdentifier>
                <msContents>
-                  <textLang mainLang="he">Hebrew</textLang>
-                  
-                  <msItem>
+                  <msItem n="1">
+                     <title key="work_3395">Piyyutim and prayers according to the rite of
+                        Carpentras</title>
+                     <title xml:lang="he" key="work_3395">פיוטים ותפלות כמנהג קרפנטרץ</title>
+                     <title xml:lang="he-Latn-x-lc" key="work_3395">Piyyuṭim utfillot ke-minhag
+                        Ḳarpenṭrats</title>
+                     <note>Contains <hi rend="italic">piyyutim</hi> for special Sabbaths, the three
+                        pilgrim festivals, circumscisions, weddings and other occasions.</note>
+                     <note>The poems (363 in total and numbered throughout) are mostly in Hebrew,
+                        but also include two compositions in Aramaic (Nos. 41, 241; <locus>ff.
+                           23v-24r, 133r</locus>), as well as five wedding songs in Catalan (written
+                        in Hebrew script), a very rare example of the use of Catalan by medieval
+                        Jews (Nos. 313, 314, 318, 321 (two poems); <locus>ff. 161r-162v, 164v-165r,
+                           165v-166v</locus>). Three of the five songs are found in another
+                        manuscript now in Jerusalem (National Library of Israel, MS Heb. 3312=8)
+                        (see Baum, 'Hebrew-Catalan Medieval Wedding Songs' (2016)).</note>
+                     <note>Includes <hi rend="italic">piyyutim</hi> by <persName
+                           key="person_88025838">Judah ha-Levi</persName>, <persName
+                           key="person_90633023">Abraham ibn Ezra</persName>, <persName
+                           key="person_100186412">Solomon ibn Gabirol</persName>, with or without
+                        specific attribution.</note>
+                     <note><locus>Ff. 183v-191v</locus> contains various pen-trials, scribbles in
+                        Hebrew, Italian and Spanish, alongside two prayers copied by a hand other
+                        than the scribe's: one for the welfare of <persName>Duke Ercole d'Este
+                              <foreign xml:lang="he">דון ארקולי דאסתי</foreign></persName> and
+                        another for the recovery of a sick person.</note>
+                     <textLang mainLang="he" otherLangs="jpa cat">Hebrew, Jewish Palestinian
+                        Aramaic, Catalan (in Hebrew characters)</textLang>
                   </msItem>
                </msContents>
                <physDesc>
                   <objectDesc form="codex">
                      <supportDesc material="chart">
-                        <support>paper</support>
-                        <extent>
-                        <dimensions unit="mm" type="leaf">    <height></height>
-                           <width></width>
-                        </dimensions>
-                           <dimensions unit="mm" type="text"><height></height><width></width></dimensions>
+                        <support>paper <p>With parchment sewing guards in the middle of
+                           quires.</p></support>
+                        <extent n="191">ff. 191 <dimensions type="leaf" unit="mm">
+                              <height>217</height>
+                              <width>148</width>
+                           </dimensions>
                         </extent>
-                        <foliation></foliation>
-                        <collation> </collation>
-                        <condition> </condition>
+                        <condition><locus>Ff. 1-2, 155, 163-165</locus> have been torn and
+                           subsequently repaired using patches of paper; parts of <locus>f.
+                              165r-v</locus> are no longer legible. <locus>F. 138</locus> is also
+                           torn but has not been repaired.</condition>
                      </supportDesc>
-                     <layoutDesc>
-                        <layout></layout>
-                     </layoutDesc>
                   </objectDesc>
-                  
                   <handDesc>
-                     <handNote>
-                      </handNote>
-                     
+                     <summary>Sephardic semi-cursive script</summary>
+                     <handNote>Copied by the same scribe, whose hand is quite variable and becomes
+                        more careless towards the end of the manuscript. The headings of the poems
+                        are mostly in Sephardic square script.</handNote>
                   </handDesc>
                   <bindingDesc>
-                     <binding><p></p>
+                     <binding>
+                        <p>Smooth light brown leather over pasteboards. Blind-tooled Greek Key
+                           frames on right and left boards. On the spine, a red leather label
+                           bearing title ‘MACHAZOR SIVE OFFIC’. At the base of the spine, a paper
+                           slip bearing the handwritten note ‘M.S. Lyell 98’.</p>
+                        <p>On the front pastedown, the bookplates of <persName key="person_7126"
+                              >Prince Augustus Frederick, Duke of Sussex</persName> and <persName
+                              key="person_7124">Clarence Esme Stuart</persName>; the bookplate of
+                              <persName key="person_7122">James P. R. Lyell</persName> is found on
+                           the facing flyleaf.</p>
                      </binding>
                   </bindingDesc>
-                 
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>
-                
-                     </origPlace>
-                     <origDate notBefore="1400" notAfter="1500" calendar="Gregorian">15th cent.</origDate>
-              
+                     <origPlace> [Catalonia or Provence </origPlace>
+                     <origDate notBefore="1400" notAfter="1500" calendar="#Gregorian">15th
+                        cent.]</origDate>
                   </origin>
                   <provenance>
-              
+                     <p>On <locus>f. 185r</locus>, two ownership inscriptions by <persName>Mosheh b.
+                           Shemuʾel Adom (?) <foreign xml:lang="he">משה בן שמואל
+                           אדום</foreign>.</persName></p>
+                     <p>In <date calendar="#Gregorian" when="1944">1944</date>, the manuscript was
+                        acquired by <persName key="person_7122">James P. R. Lyell</persName> from
+                           <persName key="person_7123">Maurice Ettinghausen</persName>.</p>
                   </provenance>
-             
-                  <acquisition>
-
-                  </acquisition>
+                  <acquisition>This manuscript was among the 100 medieval manuscripts bequeathed by
+                        <persName key="person_7122">James P. R. Lyell</persName> (1871-1948) to the
+                     Bodleian Library in <date calendar="#Gregorian" when="1949"
+                     >1949</date>.</acquisition>
                </history>
                <additional>
                   <adminInfo>
                      <recordHist>
-                        <source>
-                           Manuscript description based on <title>Catalogue of the collection of medieval manuscripts bequeathed to the Bodleian Library, Oxford by James P. R. Lyell</title>, compiled by Albinia de la Mare, Oxford 1971, <ref>no. 98</ref>
-                        </source>
+                        <source> Manuscript description based on <title>Catalogue of the collection
+                              of medieval manuscripts bequeathed to the Bodleian Library, Oxford by
+                              James P. R. Lyell</title>, compiled by Albinia de la Mare, Oxford
+                           1971, <ref>no. 98</ref>, and on the data of the Institute of Microfilmed
+                           Hebrew Manuscripts, National Library of Israel with additional
+                           enhancements by the cataloguer. </source>
                      </recordHist>
                   </adminInfo>
                   <surrogates>
                      <bibl>
-                        <idno n="MSS R.R. Film No." type="microfilm"></idno>
+                        <idno n="MSS R.R. Film No." type="microfilm">F 24829</idno>
                      </bibl>
+                     <bibl>                        <idno n="S.F. Or" type="microfilm">1104,
+                           1108</idno>                     </bibl>
                   </surrogates>
                   <listBibl>
-                     <bibl xml:id="delaMare">de la Mare, Albinia, <hi rend="italic">Catalogue of the collection of medieval manuscripts bequeathed to the Bodleian Library, Oxford, by James P. R. Lyell</hi> (Oxford, 1971), <ref target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015079922491&amp;seq=314">no. 98.</ref></bibl>
+                     <bibl xml:id="Roth">Roth, Cecil, 'The Eastertide Stoning of the Jews and its
+                        Liturgical Echoes', <hi rend="italic">Jewish Quarterly Review 35:4</hi>
+                        (1945), pp. 361-70.</bibl>
+                     <bibl xml:id="delaMare">de la Mare, Albinia, <hi rend="italic">Catalogue of the
+                           collection of medieval manuscripts bequeathed to the Bodleian Library,
+                           Oxford, by James P. R. Lyell</hi> (Oxford, 1971), <ref
+                           target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015079922491&amp;seq=314"
+                           >no. 98.</ref></bibl>
+                     <bibl xml:id="Riera">Riera i Sans, Jaume, <hi rend="italic">Cants de noces dels
+                           jueus catalans</hi> (Barcelona: Curial, 1974).</bibl>
+                     <bibl xml:id="Argenter">Argenter, Joan A., 'Code-switching and dialogism:
+                        Verbal practices among Catalan Jews in the Middle Ages', <hi rend="italic"
+                           >Language in Society 30</hi> (2001), pp. 377-402.</bibl>
+                     <bibl xml:id="Baum">Baum, Ilil, 'Hebrew-Catalan Medieval Wedding Songs:
+                        Satirical Functions of the Hebrew Component and other Linguistic Aspects',
+                           <hi rend="italic">Journal of Jewish Languages 4</hi> (2016), pp.
+                        166-202.</bibl>
                   </listBibl>
                </additional>
             </msDesc>
          </sourceDesc>
       </fileDesc>
       <revisionDesc>
-         <change>
-            
-         </change>
+         <change> </change>
       </revisionDesc>
-</teiHeader>
+   </teiHeader>
    <text>
       <body>
          <p><!--Body paragraph provided for validation and future transcription--></p>
