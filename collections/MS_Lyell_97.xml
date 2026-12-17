@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/msdesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://raw.githubusercontent.com/msdesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0" xml:id="manuscript_1186">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0"
+   xml:id="manuscript_1186">
    <teiHeader xmlns="http://www.tei-c.org/ns/1.0">
       <fileDesc>
          <titleStmt>
-            <title></title>
-            
-            <respStmt>
-               <resp>Cataloguer</resp>
-               <persName></persName>
+            <title>MS. Lyell 97</title>
+            <respStmt xml:id="AH">
+               <resp when="2026">Encoding</resp>
+               <persName>Alex Hitchman</persName>
+            </respStmt>
+            <respStmt xml:id="CP">
+               <resp when="2026">Cataloguer</resp>
+               <persName>Celeste Pan</persName>
             </respStmt>
          </titleStmt>
          <editionStmt>
@@ -29,9 +33,9 @@
             <distributor>
                <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
             </distributor>
-            <idno type="msID"></idno>
+            <idno type="msID">MS_Lyell_97</idno>
             <idno type="catalogue">Hebrew</idno>
-            <idno type="collection"><!-- insert normalized form of collection --></idno>
+            <idno type="collection">Lyell Collection</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc xml:lang="en">
@@ -41,86 +45,121 @@
                   <settlement>Oxford</settlement>
                   <institution>Oxford University</institution>
                   <repository>Bodleian Library</repository>
+                  <collection>Lyell Collection</collection>
                   <idno>MS. Lyell 97</idno>
                </msIdentifier>
                <msContents>
-                  <textLang mainLang="he">Hebrew</textLang>
-                  
-                  <msItem>
+                  <msItem n="1">
+                     <title key="work_3396">Maḥzor for the Day of Atonement according to the rite of
+                        Carpentras</title>
+                     <title xml:lang="he" key="work_3396">מחזור מנהג קרפנטרץ ליום כפור</title>
+                     <title xml:lang="he-Latn-x-lc">Maḥzor minhag Ḳarpenṭrats le-yom kipur</title>
+                     <note>The beginning is defective. <locus>F. 1</locus> begins just before the
+                           <hi rend="italic">Amidah</hi> of the <hi rend="italic">Shacharit</hi>
+                        service.</note>
+                     <note>At the end of the manuscript, the end of the <hi rend="italic"
+                           >Neʾilah</hi> service is followed by the Book of Jonah (<locus>ff.
+                           119r-120v</locus>) and a selection of some <hi rend="italic"
+                           >piyyutim</hi> (<locus>ff. 120v-122r</locus>).</note>
+                     <textLang mainLang="he">Hebrew</textLang>
                   </msItem>
                </msContents>
                <physDesc>
                   <objectDesc form="codex">
-                     <supportDesc material="perg">
-                        <support>parchment</support>
-                        <extent>
-                        <dimensions unit="mm" type="leaf">    <height></height>
-                           <width></width>
-                        </dimensions>
-                           <dimensions unit="mm" type="text"><height></height><width></width></dimensions>
+                     <supportDesc material="mixed">
+                        <support>paper and parchment <p>The outer and inner bifolia of quires are
+                              parchment, and the remaining bifolia are paper.</p></support>
+                        <extent n="122">ff. 122 <dimensions type="leaf" unit="mm">
+                              <height>201</height>
+                              <width>134</width>
+                           </dimensions>
                         </extent>
-                        <foliation></foliation>
-                        <collation> </collation>
-                        <condition> </condition>
+                        <condition><p>Significant water damage and corrosion of the paper by the ink
+                              at the end of the manuscript; as a result of this, parts of <locus>ff.
+                                 119-122</locus> are no longer legible.</p>
+                           <p>Wormholes on the margins of some folios (especially <locus>ff.
+                                 96-110</locus>); for the most part, this does not affect the
+                              legibility of the text.</p>
+                           <p>Throughout the manuscript, many early repairs to the margins using
+                              patches of paper.</p>
+                        </condition>
                      </supportDesc>
-                     <layoutDesc>
-                        <layout></layout>
-                     </layoutDesc>
                   </objectDesc>
-                  
                   <handDesc>
-                     <handNote>
-                      </handNote>
-                     
+                     <summary>Italo-Sephardic semicursive script</summary>
+                     <handNote>The square script initial words of the prayers are broadly Sephardic
+                        in appearance. The semicursive script of the main text exhibits a mixture of
+                        Italian and Sephardic features, with the former being somewhat more
+                        pronounced.</handNote>
                   </handDesc>
                   <bindingDesc>
-                     <binding><p></p>
+                     <binding>
+                        <p>Smooth light brown leather over pasteboards. Blind-tooled Greek Key
+                           frames on right and left boards. On the spine, a red leather label
+                           bearing title ‘MACHAZOR SEU LIB. OFFICIAL’(?). At the base of the spine,
+                           a paper slip bearing the handwritten note ‘M.S. Lyell 97’.</p>
+                        <p>On the front pastedown, the bookplates of <persName key="person_7126"
+                              >Prince Augustus Frederick, Duke of Sussex</persName> and <persName
+                              key="person_7124">Clarence Esme Stuart</persName>; the bookplate of
+                              <persName key="person_7122">James P. R. Lyell</persName> is found on
+                           the facing flyleaf.</p>
                      </binding>
                   </bindingDesc>
-                 
                </physDesc>
                <history>
                   <origin>
-                     <origPlace>
-                
-                     </origPlace>
-                     <origDate notBefore="1400" notAfter="1500" calendar="Gregorian">15th cent.</origDate>
-              
+                     <origPlace>[Italy </origPlace>
+                     <origDate notBefore="1400" notAfter="1500" calendar="#Gregorian">15th
+                        cent.]</origDate>
                   </origin>
                   <provenance>
-              
-                  </provenance>
-             
-                  <acquisition>
-
-                  </acquisition>
+                     <p>Formerly in the libraries of <persName key="person_7126">Prince Augustus
+                           Frederick, Duke of Sussex</persName> (1773-1843), sixth son of <persName
+                           key="person_7127">King George III</persName>, and of <persName
+                           key="person_7124">Clarence Esme Stuart</persName> (1828-1903), as
+                        indicated by their bookplates on the front pastedown.</p>
+                     <p>In <date calendar="#Gregorian" when="1944">1944</date>, the manuscript was
+                        acquired by <persName key="person_7122">James P. R. Lyell</persName> from
+                           <persName key="person_7123">Maurice
+                     Ettinghausen</persName>.</p></provenance>
+                  <acquisition>This manuscript was among the 100 medieval manuscripts bequeathed by
+                        <persName key="person_7122">James P. R. Lyell</persName> (1871-1948) to the
+                     Bodleian Library in <date calendar="#Gregorian" when="1949"
+                     >1949</date>.</acquisition>
                </history>
                <additional>
                   <adminInfo>
                      <recordHist>
-                        <source>
-                           Manuscript description based on <title>Catalogue of the collection of medieval manuscripts bequeathed to the Bodleian Library, Oxford by James P. R. Lyell</title>, compiled by Albinia de la Mare, Oxford 1971, <ref>no. 97</ref>
-                        </source>
+                        <source> Manuscript description based on <title>Catalogue of the collection
+                              of medieval manuscripts bequeathed to the Bodleian Library, Oxford by
+                              James P. R. Lyell</title>, compiled by Albinia de la Mare, Oxford
+                           1971, <ref>no. 97</ref>, and on the data of the Institute of Microfilmed
+                           Hebrew Manuscripts, National Library of Israel with additional
+                           enhancements by the cataloguer. </source>
                      </recordHist>
                   </adminInfo>
                   <surrogates>
                      <bibl>
-                        <idno n="MSS R.R. Film No." type="microfilm"></idno>
+                        <idno n="MSS R.R. Film No." type="microfilm">F 24828</idno>
                      </bibl>
+                     <bibl>                        <idno n="S.F. Or" type="microfilm"
+                        >1104</idno>                     </bibl>
                   </surrogates>
                   <listBibl>
-                     <bibl xml:id="delaMare">de la Mare, Albinia, <hi rend="italic">Catalogue of the collection of medieval manuscripts bequeathed to the Bodleian Library, Oxford, by James P. R. Lyell</hi> (Oxford, 1971), <ref target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015079922491&amp;seq=313">no. 97.</ref></bibl>
+                     <bibl xml:id="delaMare">de la Mare, Albinia, <hi rend="italic">Catalogue of the
+                           collection of medieval manuscripts bequeathed to the Bodleian Library,
+                           Oxford, by James P. R. Lyell</hi> (Oxford, 1971), <ref
+                           target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015079922491&amp;seq=313"
+                           >no. 97.</ref></bibl>
                   </listBibl>
                </additional>
             </msDesc>
          </sourceDesc>
       </fileDesc>
       <revisionDesc>
-         <change>
-            
-         </change>
+         <change> </change>
       </revisionDesc>
-</teiHeader>
+   </teiHeader>
    <text>
       <body>
          <p><!--Body paragraph provided for validation and future transcription--></p>

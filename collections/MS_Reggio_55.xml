@@ -6,7 +6,7 @@
          <titleStmt>
             <title>MS. Reggio 55</title>
             <respStmt xml:id="AH">
-               <resp>Encoding</resp>
+               <resp when="2026">Encoding</resp>
                <persName>Alex Hitchman</persName>
             </respStmt>
             <respStmt xml:id="CP">
@@ -33,7 +33,6 @@
             </distributor>
             <idno type="msID">MS_Reggio_55</idno>
             <idno type="catalogue">Hebrew</idno>
-            <idno type="collection">Stub Files</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc xml:lang="en">

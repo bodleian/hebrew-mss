@@ -3306,7 +3306,8 @@
                         1021-1058</persName>
                     <persName type="variant" xml:lang="he">גבירול, שלמה בן יהודה אבן</persName>
                     <persName type="variant" xml:lang="ar">ابن جبيرول، سليمان</persName>
-                    <persName type="variant">Ibn Gabirol</persName>
+                    <persName type="variant">Solomon ibn Gabirol</persName>
+                    <persName type="variant">Shelomoh ibn Gabirol</persName>
                     <persName type="variant" xml:lang="he">אבן גבירול, שלמה</persName>
                     <note type="links">
                         <list type="links">
@@ -19012,6 +19013,118 @@
                     <persName type="variant">Meʾir ha-Kohen</persName>
                     <persName type="variant" xml:lang="he">מאיר הכהן</persName>
                     <!-- Found in: ../../hebrew-mss/collections/MS_Arch_Selden_A_4.xml -->
+                </person>
+                <person xml:id="person_7122">
+                    <persName type="display">Lyell, James P. R. (James Patrick Ronaldson), 1871-1948</persName>
+                    <persName type="variant">Jacobus Lyell</persName>
+                <note type="links">
+                    <list type="links">
+                        <item>
+                            <ref target="https://viaf.org/en/viaf/64157046">
+                                <title>VIAF</title>
+                            </ref>
+                        </item>
+                    </list>
+                </note>
+                <!-- Found in: ../../hebrew-mss/collections/MS_Lyell_99.xml -->
+                </person>
+                <person xml:id="person_7123">
+                    <persName type="display">Ettinghausen, Maurice-Léon, 1883-1974</persName>
+                    <persName type="variant">Maurice Ettinghausen</persName>
+                    <note type="links">
+                        <list type="links">
+                            <item>
+                                <ref target="https://viaf.org/en/viaf/66018018">
+                                    <title>VIAF</title>
+                                </ref>
+                            </item>
+                        </list>
+                    </note>
+                    <!-- Found in: ../../hebrew-mss/collections/MS_Lyell_98.xml -->
+                </person>
+                <person xml:id="person_7124">
+                    <persName type="display">Stuart, Clarence Esme</persName>
+                    <persName type="variant">Clarence Esme Stuart</persName>
+                    <note type="links">
+                        <list type="links">
+                            <item>
+                                <ref target="https://viaf.org/en/viaf/579159234087803370763">
+                                    <title>VIAF</title>
+                                </ref>
+                            </item>
+                        </list>
+                    </note>
+                    <!-- Found in: ../../hebrew-mss/collections/MS_Lyell_98.xml -->
+                </person>
+                <person xml:id="person_7125">
+                    <persName type="display">Rosenthal, Albi, 1914-2004</persName>
+                    <persName type="variant">Albrecht RosenthaL</persName>
+                    <note type="links">
+                        <list type="links">
+                            <item>
+                                <ref target="https://viaf.org/en/viaf/93607846">
+                                    <title>VIAF</title>
+                                </ref>
+                            </item>
+                        </list>
+                    </note>
+                    <!-- Found in: ../../hebrew-mss/collections/MS_Lyell_96.xml -->
+                </person>
+                <person xml:id="person_7126">
+                    <persName type="display">Augustus Frederick, Prince, Duke of Sussex, 1773-1843</persName>
+                    <note type="links">
+                        <list type="links">
+                            <item>
+                                <ref target="https://viaf.org/en/viaf/59434926">
+                                    <title>VIAF</title>
+                                </ref>
+                            </item>
+                        </list>
+                    </note>
+                    <!-- Found in: ../../hebrew-mss/collections/MS_Lyell_97.xml -->
+                </person>
+                <person xml:id="person_7127">
+                    <persName type="display">George III, King of Great Britain, 1738-1820</persName>
+                    <note type="links">
+                        <list type="links">
+                            <item>
+                                <ref target="https://viaf.org/en/viaf/49264990">
+                                    <title>VIAF</title>
+                                </ref>
+                            </item>
+                        </list>
+                    </note>
+                    <!-- Found in: ../../hebrew-mss/collections/MS_Lyell_97.xml -->
+                </person>
+                <person xml:id="person_7128">
+                    <persName type="display">Finzi, Mordecai, -1474</persName>
+                    <persName type="variant">Mordekhai b. Avraham Finzi</persName>
+                    <persName type="variant" xml:lang="he">מרדכי פינצי</persName>
+                    <persName type="variant" xml:lang="he">מרדכי בן אברהם פינצי</persName>
+                    <note type="links">
+                        <list type="links">
+                            <item>
+                                <ref target="https://viaf.org/en/viaf/35871778">
+                                    <title>VIAF</title>
+                                </ref>
+                            </item>
+                        </list>
+                    </note>
+                    <!-- Found in: ../../hebrew-mss/collections/MS_Lyell_96.xml -->
+                </person>
+                <person xml:id="person_7129">
+                    <persName type="display">Batecombe, William</persName>
+                    <persName type="variant">William Batecombe</persName>
+                    <note type="links">
+                        <list type="links">
+                            <item>
+                                <ref target="https://viaf.org/en/viaf/204725414">
+                                    <title>VIAF</title>
+                                </ref>
+                            </item>
+                        </list>
+                    </note>
+                    <!-- Found in: ../../hebrew-mss/collections/MS_Lyell_96.xml -->
                 </person>
             </listPerson>
         </body>
